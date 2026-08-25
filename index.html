@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AMRAP by DR</title>
+<meta name="description" content="AMRAP by DR — Rundenzähler für dein Training zu Hause mit einer Kettlebell.">
+<style>
+  :root {
+    --bg: #ffffff; --fg: #14161c; --muted: #5a6270; --rule: #e3e5ea;
+    --accent: #0a5bd3; --card: #f6f7f9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0d0f14; --fg: #e9ebf0; --muted: #98a0b0; --rule: #242832;
+            --accent: #6f9bff; --card: #161a22; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 40rem; margin: 0 auto; padding: 5rem 1.5rem 6rem; }
+  .mark { display: flex; align-items: center; gap: 1rem; margin-bottom: 2rem; }
+  .mark svg { display: block; border-radius: 22%; flex: none; }
+  h1 { font-size: 2.1rem; line-height: 1.1; letter-spacing: -.025em; margin: 0; }
+  .sub { color: var(--muted); margin: .4rem 0 0; }
+  .lead { font-size: 1.15rem; line-height: 1.55; margin: 0 0 2.5rem; }
+  h2 { font-size: 1rem; letter-spacing: .06em; text-transform: uppercase;
+       color: var(--muted); margin: 2.5rem 0 .9rem; font-weight: 600; }
+  ul.punkte { margin: 0 0 1rem; padding-left: 1.2rem; }
+  ul.punkte li { margin-bottom: .5rem; }
+  .links { display: grid; gap: .6rem; }
+  .links a {
+    display: flex; justify-content: space-between; align-items: center;
+    background: var(--card); border: 1px solid var(--rule); border-radius: .75rem;
+    padding: 1rem 1.25rem; text-decoration: none; color: var(--fg);
+  }
+  .links a:hover { border-color: var(--accent); }
+  .links .pfeil { color: var(--muted); }
+  footer { border-top: 1px solid var(--rule); margin-top: 3.5rem; padding-top: 1.5rem;
+           color: var(--muted); font-size: .9rem; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="mark">
+  <svg width="76" height="76" viewBox="0 0 1024 1024" fill="none" aria-hidden="true">
+    <rect width="1024" height="1024" fill="#000000"/>
+    <circle cx="512" cy="512" r="346" stroke="rgba(255,255,255,0.10)" stroke-width="104"/>
+    <circle cx="512" cy="512" r="346" stroke="#0A84FF" stroke-width="104" stroke-linecap="round" stroke-dasharray="1522 652" transform="rotate(-90 512 512)"/>
+    <path d="M410 416 C 410 311, 614 311, 614 416" stroke="#FFFFFF" stroke-width="56" stroke-linecap="round"/>
+    <path d="M512 398 C 626 398, 698 486, 698 573 C 698 660, 626 714, 512 714 C 398 714, 326 660, 326 573 C 326 486, 398 398, 512 398 Z" fill="#FFFFFF"/>
+  </svg>
+  <div>
+    <h1>AMRAP by DR</h1>
+    <p class="sub">Rundenzähler für dein Training zu Hause</p>
+  </div>
+</div>
+
+<p class="lead">Eine Kettlebell, eine feste Zeit, so viele Runden wie möglich. Die App zählt mit, damit du es nicht musst.</p>
+
+<h2>Was sie macht</h2>
+<ul class="punkte">
+  <li>Ein großer Knopf zählt deine Runden — mehr Bedienung braucht es beim Schwitzen nicht.</li>
+  <li>Der Ring zeigt die verbleibende Zeit und wechselt die Farbe, dazu gibt es ein hörbares Signal.</li>
+  <li>Ab der ersten Minute rechnet sie hoch, wo du bei diesem Tempo landest.</li>
+  <li>Jedes Gewicht und jedes Workout hat seinen eigenen Rekord.</li>
+  <li>Alles bleibt auf deinem iPhone. Kein Konto, kein Server, keine Auswertung.</li>
+</ul>
+
+<h2>Rechtliches und Hilfe</h2>
+<div class="links">
+  <a href="support.html"><span>Support und häufige Fragen</span><span class="pfeil">→</span></a>
+  <a href="datenschutz.html"><span>Datenschutzerklärung</span><span class="pfeil">→</span></a>
+  <a href="impressum.html"><span>Impressum</span><span class="pfeil">→</span></a>
+</div>
+
+<footer>
+  <p>Kontakt: <a href="mailto:amrapbydr@icloud.com">amrapbydr@icloud.com</a></p>
+  <p>Stand: 25. August 2026</p>
+</footer>
+
+</div>
+</body>
+</html>
